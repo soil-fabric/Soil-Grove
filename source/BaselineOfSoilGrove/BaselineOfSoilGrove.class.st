@@ -25,5 +25,5 @@ BaselineOfSoilGrove >> soil: spec [
 
 	spec baseline: 'Soil' with: [
 		spec
-			repository: 'github://ApptiveGrid/Soil:3a7558cf5cd6411b32c1c1a7995cc3aae7360f07/src' ]
+			repository: 'github://ApptiveGrid/Soil:33ab72455e7cc899f8c943c7b1db85ba6ec42c43/src' ]
 ]
